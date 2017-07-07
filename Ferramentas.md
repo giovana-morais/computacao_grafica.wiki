@@ -10,3 +10,7 @@ A biblioteca three.js é uma biblioteca em JavaScript que usa do WebGL para apre
 
 ## Blender
 O Blender é um software gratuito e open-source para criação 3D. No projeto, ele foi usado para a adição de bones (elementos que permitem o movimento dos personagens) e para algumas alterações em movimentos e poses.
+
+# Sites Utilizados
++ Free3DS
++ Yobi
