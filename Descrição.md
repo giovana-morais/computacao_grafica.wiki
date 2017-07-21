@@ -7,11 +7,8 @@ A animação consistirá em um grupo de personagens de Star Wars realizando uma 
 Os elementos em cena são:    
 * Personagem principal 
     * Stormtrooper
-* Personagens secundários 
+* Personagem secundário
     * Mestre Yoda
-    * Darth Maul
-    * R2-D2
 * Objetos de cenário
     * Background
-    * Nave
 * Câmeras
